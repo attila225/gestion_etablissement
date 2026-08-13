@@ -1,0 +1,134 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1220"/>
+      <stop offset="45%" stop-color="#101a2e"/>
+      <stop offset="100%" stop-color="#1b2a4a"/>
+    </linearGradient>
+
+    <radialGradient id="glowMain" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#d99a2b" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#d99a2b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#d99a2b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSoft" cx="8%" cy="95%" r="60%">
+      <stop offset="0%" stop-color="#3a5a8a" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3a5a8a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#101a2e" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#101a2e" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#101a2e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d99a2b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d99a2b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d99a2b" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#faf8f3" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#glowMain)"/>
+  <rect width="1920" height="1080" fill="url(#glowSoft)"/>
+
+  <!-- Grand cercle orbital décoratif, style "réseau de savoir" -->
+  <g opacity="0.5">
+    <circle cx="1500" cy="330" r="420" fill="none" stroke="#d99a2b" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="1500" cy="330" r="330" fill="none" stroke="#faf8f3" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="1500" cy="330" r="240" fill="none" stroke="#d99a2b" stroke-opacity="0.10" stroke-width="1"/>
+  </g>
+
+  <!-- Points connectés (réseau / apprentissage) -->
+  <g stroke="#d99a2b" stroke-opacity="0.22" stroke-width="1.2">
+    <line x1="1500" y1="330" x2="1300" y2="150"/>
+    <line x1="1500" y1="330" x2="1750" y2="120"/>
+    <line x1="1500" y1="330" x2="1830" y2="420"/>
+    <line x1="1500" y1="330" x2="1620" y2="600"/>
+    <line x1="1500" y1="330" x2="1240" y2="470"/>
+    <line x1="1300" y1="150" x2="1750" y2="120"/>
+    <line x1="1830" y1="420" x2="1620" y2="600"/>
+  </g>
+  <g fill="#d99a2b">
+    <circle cx="1500" cy="330" r="7" fill-opacity="0.85"/>
+    <circle cx="1300" cy="150" r="4" fill-opacity="0.6"/>
+    <circle cx="1750" cy="120" r="4" fill-opacity="0.6"/>
+    <circle cx="1830" cy="420" r="4" fill-opacity="0.6"/>
+    <circle cx="1620" cy="600" r="4" fill-opacity="0.6"/>
+    <circle cx="1240" cy="470" r="4" fill-opacity="0.6"/>
+  </g>
+
+  <!-- Toque de diplômé, pièce maîtresse, grande echelle, coin superieur droit -->
+  <g transform="translate(1500,330) scale(1.9)" opacity="0.85">
+    <polygon points="0,-10 95,26 0,62 -95,26" fill="#faf8f3" fill-opacity="0.10" stroke="#faf8f3" stroke-opacity="0.35" stroke-width="1.5"/>
+    <polygon points="0,-10 95,26 0,45 -95,26" fill="#d99a2b" fill-opacity="0.18" stroke="none"/>
+    <rect x="-16" y="26" width="32" height="48" rx="4" fill="#faf8f3" fill-opacity="0.08" stroke="#faf8f3" stroke-opacity="0.3" stroke-width="1.2"/>
+    <line x1="76" y1="18" x2="76" y2="78" stroke="#faf8f3" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="76" cy="84" r="7" fill="#d99a2b" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Ligne d'accent horizontale subtile -->
+  <rect x="0" y="540" width="1920" height="1.5" fill="url(#amberLine)" opacity="0.4"/>
+
+  <!-- Livre ouvert, coin inférieur gauche, grande echelle -->
+  <g transform="translate(260,940) scale(1.6)" opacity="0.55" fill="none" stroke="#faf8f3" stroke-width="1.5">
+    <path d="M0,0 C-70,-22 -140,-22 -200,0 L-200,105 C-140,83 -70,83 0,105 C70,83 140,83 200,105 L200,0 C140,-22 70,-22 0,0 Z" stroke-opacity="0.22"/>
+    <line x1="0" y1="0" x2="0" y2="105" stroke-opacity="0.22"/>
+    <path d="M-160,20 L-40,32" stroke-opacity="0.15"/>
+    <path d="M-160,45 L-50,55" stroke-opacity="0.15"/>
+    <path d="M40,32 L160,20" stroke-opacity="0.15"/>
+    <path d="M50,55 L160,45" stroke-opacity="0.15"/>
+  </g>
+
+  <!-- Batiment scolaire silhouette, base -->
+  <g transform="translate(1080,1080)" opacity="0.5" fill="none" stroke="#faf8f3" stroke-width="1.5">
+    <polygon points="-40,-180 500,-180 500,0 -40,0" stroke-opacity="0.12"/>
+    <polygon points="-70,-180 530,-180 230,-260" stroke-opacity="0.16"/>
+    <line x1="10" y1="-160" x2="10" y2="-20" stroke-opacity="0.14"/>
+    <line x1="90" y1="-160" x2="90" y2="-20" stroke-opacity="0.14"/>
+    <line x1="170" y1="-160" x2="170" y2="-20" stroke-opacity="0.14"/>
+    <line x1="250" y1="-160" x2="250" y2="-20" stroke-opacity="0.14"/>
+    <line x1="330" y1="-160" x2="330" y2="-20" stroke-opacity="0.14"/>
+    <line x1="410" y1="-160" x2="410" y2="-20" stroke-opacity="0.14"/>
+    <rect x="200" y="-90" width="60" height="90" stroke-opacity="0.18"/>
+  </g>
+
+  <!-- Etoiles de reussite dispersees -->
+  <g fill="#d99a2b">
+    <polygon points="0,-16 4.7,-5 16.8,-5 7.2,2 10.8,13.6 0,6.4 -10.8,13.6 -7.2,2 -16.8,-5 -4.7,-5" transform="translate(180,240) scale(1.1)" fill-opacity="0.5"/>
+    <polygon points="0,-16 4.7,-5 16.8,-5 7.2,2 10.8,13.6 0,6.4 -10.8,13.6 -7.2,2 -16.8,-5 -4.7,-5" transform="translate(230,300) scale(0.6)" fill-opacity="0.3"/>
+    <polygon points="0,-16 4.7,-5 16.8,-5 7.2,2 10.8,13.6 0,6.4 -10.8,13.6 -7.2,2 -16.8,-5 -4.7,-5" transform="translate(1750,760) scale(0.8)" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Particules lumineuses eparses -->
+  <g fill="#d99a2b">
+    <circle cx="420" cy="120" r="2.5" fill-opacity="0.5"/>
+    <circle cx="700" cy="80" r="1.8" fill-opacity="0.4"/>
+    <circle cx="90" cy="380" r="2" fill-opacity="0.4"/>
+    <circle cx="1050" cy="200" r="1.6" fill-opacity="0.35"/>
+    <circle cx="1650" cy="850" r="2.2" fill-opacity="0.4"/>
+    <circle cx="1400" cy="950" r="1.8" fill-opacity="0.35"/>
+    <circle cx="600" cy="700" r="2" fill-opacity="0.3"/>
+  </g>
+  <g fill="#faf8f3">
+    <circle cx="300" cy="600" r="1.6" fill-opacity="0.3"/>
+    <circle cx="1750" cy="300" r="1.6" fill-opacity="0.3"/>
+    <circle cx="900" cy="900" r="1.8" fill-opacity="0.25"/>
+  </g>
+
+  <!-- Voile central pour lisibilite de la carte de connexion -->
+  <rect width="1920" height="1080" fill="url(#glowCenter)"/>
+
+  <!-- Vignette globale pour profondeur -->
+  <rect width="1920" height="1080" fill="none" stroke="#0a1220" stroke-width="0"/>
+</svg>
